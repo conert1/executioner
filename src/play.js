@@ -35,6 +35,8 @@ class Hangman {
             }
         }
 
+ 
+
         // Update displayed word
         document.getElementById("play-area").innerHTML =
             this.list.join("");
@@ -136,6 +138,7 @@ class Hangman {
   }
   gameOver() {
     document.getElementById("game-lost").style.display = "block";
+    document.getElementById("restart").style.display = "block"
     this.hideGraphics();
   }
 
@@ -146,13 +149,13 @@ class Hangman {
     document.getElementById("input").style.display = "none";
   }
 
-  restart(){
-    document.getElementById("restart").addEventListener("click", () => {
+  // restart(){
+    // document.getElementById("restart").addEventListener("click", () => {
     // window.currentHangmanGame.restartGame();
-    console.log("-------------------------------------------")
-    window.location.reload();
-});
-  }
+    // console.log("-------------------------------------------")
+    // window.location.reload();
+// });
+  // }
 
   
   

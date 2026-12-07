@@ -166,3 +166,11 @@ button{
     height: 30px;
   }
 }
+
+/* #restart{
+  margin-left: 40%;
+} */
+ #restart {
+  display: block;
+  margin: 0 auto;
+}

@@ -9,6 +9,9 @@ window.onload = function() {
       document.getElementById("game-lost").style.display = "none";
       document.getElementById("game-won").style.display = "none";
 
+             // hide restart button
+        document.getElementById("restart").style.display = "none"
+
     };
 
 let globalTheme;
@@ -34,7 +37,11 @@ function initializePlay(selectedTheme) {
     }
   }
   document.getElementById("play-area").innerHTML = number.join("");
-  document.getElementById("global-theme").innerHTML = globalTheme + "remember to remove ==" + selectedTheme;
+  // document.getElementById("global-theme").innerHTML = globalTheme + "remember to remove ==" + selectedTheme;
+    document.getElementById("global-theme").innerHTML = globalTheme ;
+
+         // show restart button
+        document.getElementById("restart").style.display = "block"
   return number;
 }
 
@@ -70,8 +77,8 @@ document.querySelectorAll("#theme button").forEach((button) => {
   });
 
        document.getElementById("restart").addEventListener("click", () => {
-    // window.currentHangmanGame.restartGame();
-    console.log("-------------------------------------------")
+    window.currentHangmanGame.restartGame();
+    // console.log("-------------------------------------------")
     window.location.reload();
 });
 });
